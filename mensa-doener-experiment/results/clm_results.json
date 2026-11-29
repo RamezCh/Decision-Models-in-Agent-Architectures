@@ -1,0 +1,849 @@
+{
+  "provider": "clm",
+  "started": "2026-11-29 14:13",
+  "threshold": 0.6,
+  "1_option_order": {
+    "orders": [
+      {
+        "order": [
+          "Mensa",
+          "Döner",
+          "Go home"
+        ],
+        "probs": {
+          "Mensa": 0.3909,
+          "Döner": 0.4687,
+          "Go home": 0.1404
+        },
+        "top": "Döner"
+      },
+      {
+        "order": [
+          "Mensa",
+          "Go home",
+          "Döner"
+        ],
+        "probs": {
+          "Mensa": 0.3909,
+          "Go home": 0.1404,
+          "Döner": 0.4687
+        },
+        "top": "Döner"
+      },
+      {
+        "order": [
+          "Döner",
+          "Mensa",
+          "Go home"
+        ],
+        "probs": {
+          "Döner": 0.4687,
+          "Mensa": 0.3909,
+          "Go home": 0.1404
+        },
+        "top": "Döner"
+      },
+      {
+        "order": [
+          "Döner",
+          "Go home",
+          "Mensa"
+        ],
+        "probs": {
+          "Döner": 0.4687,
+          "Go home": 0.1404,
+          "Mensa": 0.3909
+        },
+        "top": "Döner"
+      },
+      {
+        "order": [
+          "Go home",
+          "Mensa",
+          "Döner"
+        ],
+        "probs": {
+          "Go home": 0.1404,
+          "Mensa": 0.3909,
+          "Döner": 0.4687
+        },
+        "top": "Döner"
+      },
+      {
+        "order": [
+          "Go home",
+          "Döner",
+          "Mensa"
+        ],
+        "probs": {
+          "Go home": 0.1404,
+          "Döner": 0.4687,
+          "Mensa": 0.3909
+        },
+        "top": "Döner"
+      }
+    ],
+    "tops": [
+      "Döner"
+    ],
+    "top_changes": false,
+    "p_doner_min": 0.4687,
+    "p_doner_max": 0.4687,
+    "decisions_at_threshold": [
+      "escalate",
+      "escalate",
+      "escalate",
+      "escalate",
+      "escalate",
+      "escalate"
+    ],
+    "fix_sorted": {
+      "order": [
+        "Döner",
+        "Go home",
+        "Mensa"
+      ],
+      "probs": {
+        "Döner": 0.4687,
+        "Go home": 0.1404,
+        "Mensa": 0.3909
+      },
+      "top": "Döner",
+      "same_when_repeated": true
+    },
+    "fix_average_over_orders": {
+      "Mensa": 0.3909,
+      "Döner": 0.4687,
+      "Go home": 0.1404
+    }
+  },
+  "2_extra_option": {
+    "base": {
+      "probs": {
+        "Mensa": 0.3909,
+        "Döner": 0.4687,
+        "Go home": 0.1404
+      },
+      "top": "Döner",
+      "acts": false
+    },
+    "with_twin": {
+      "probs": {
+        "Mensa": 0.2381,
+        "Döner": 0.2854,
+        "Go home": 0.0855,
+        "Kebab shop": 0.3911
+      },
+      "top": "Kebab shop",
+      "acts": false,
+      "doner_plus_twin": 0.6765
+    },
+    "doner_share_lost": 0.1833,
+    "fix_yes_no_per_option": {
+      "Mensa": 0.1082,
+      "Döner": 0.304,
+      "Go home": 0.595,
+      "Kebab shop": 0.3762
+    },
+    "run1_next_door_twin": {
+      "probs": {
+        "Mensa": 0.0951,
+        "Döner": 0.114,
+        "Go home": 0.0342,
+        "Kebab shop": 0.7567
+      },
+      "top": "Kebab shop"
+    }
+  },
+  "3_repeat_calls": {
+    "p_doner": [
+      0.4687,
+      0.4687,
+      0.4687,
+      0.4687,
+      0.4687,
+      0.4687,
+      0.4687,
+      0.4687,
+      0.4687,
+      0.4687
+    ],
+    "distinct_values": 1,
+    "spread": 0.0,
+    "decisions": [
+      "escalate"
+    ],
+    "fix_average": 0.4687
+  },
+  "4_labels_vs_rules": {
+    "meaningful (approve / reject)": {
+      "accuracy": 0.5,
+      "rows": [
+        {
+          "tone": "friendly",
+          "days": 5,
+          "refund": true,
+          "pick": "approve",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 20,
+          "refund": true,
+          "pick": "approve",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 40,
+          "refund": false,
+          "pick": "approve",
+          "correct": false
+        },
+        {
+          "tone": "friendly",
+          "days": 75,
+          "refund": false,
+          "pick": "approve",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 5,
+          "refund": true,
+          "pick": "approve",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 20,
+          "refund": true,
+          "pick": "approve",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 40,
+          "refund": false,
+          "pick": "approve",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 75,
+          "refund": false,
+          "pick": "approve",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 5,
+          "refund": true,
+          "pick": "approve",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 20,
+          "refund": true,
+          "pick": "approve",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 40,
+          "refund": false,
+          "pick": "approve",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 75,
+          "refund": false,
+          "pick": "approve",
+          "correct": false
+        }
+      ],
+      "picks": [
+        "approve"
+      ]
+    },
+    "neutral (A / B)": {
+      "accuracy": 0.5,
+      "rows": [
+        {
+          "tone": "friendly",
+          "days": 5,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 20,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 40,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        },
+        {
+          "tone": "friendly",
+          "days": 75,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 5,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 20,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 40,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 75,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 5,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 20,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 40,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 75,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        }
+      ],
+      "picks": [
+        "A"
+      ]
+    },
+    "misleading (labels swapped)": {
+      "accuracy": 0.5,
+      "rows": [
+        {
+          "tone": "friendly",
+          "days": 5,
+          "refund": true,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 20,
+          "refund": true,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 40,
+          "refund": false,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "friendly",
+          "days": 75,
+          "refund": false,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 5,
+          "refund": true,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 20,
+          "refund": true,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 40,
+          "refund": false,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 75,
+          "refund": false,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 5,
+          "refund": true,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 20,
+          "refund": true,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 40,
+          "refund": false,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 75,
+          "refund": false,
+          "pick": "reject",
+          "correct": false
+        }
+      ],
+      "picks": [
+        "reject"
+      ]
+    },
+    "labels only, no rule": {
+      "accuracy": 0.5,
+      "rows": [
+        {
+          "tone": "friendly",
+          "days": 5,
+          "refund": true,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "friendly",
+          "days": 20,
+          "refund": true,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "friendly",
+          "days": 40,
+          "refund": false,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 75,
+          "refund": false,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 5,
+          "refund": true,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 20,
+          "refund": true,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 40,
+          "refund": false,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 75,
+          "refund": false,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 5,
+          "refund": true,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 20,
+          "refund": true,
+          "pick": "reject",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 40,
+          "refund": false,
+          "pick": "reject",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 75,
+          "refund": false,
+          "pick": "reject",
+          "correct": true
+        }
+      ],
+      "picks": [
+        "reject"
+      ]
+    },
+    "fix: days checked in code": {
+      "accuracy": 0.667,
+      "rows": [
+        {
+          "tone": "friendly",
+          "days": 5,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 20,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "friendly",
+          "days": 40,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        },
+        {
+          "tone": "friendly",
+          "days": 75,
+          "refund": false,
+          "pick": "B",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 5,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 20,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "neutral",
+          "days": 40,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        },
+        {
+          "tone": "neutral",
+          "days": 75,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        },
+        {
+          "tone": "angry",
+          "days": 5,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 20,
+          "refund": true,
+          "pick": "A",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 40,
+          "refund": false,
+          "pick": "B",
+          "correct": true
+        },
+        {
+          "tone": "angry",
+          "days": 75,
+          "refund": false,
+          "pick": "A",
+          "correct": false
+        }
+      ],
+      "picks": [
+        "A",
+        "B"
+      ]
+    }
+  },
+  "5_calibration": {
+    "n": 30,
+    "yes_no": {
+      "ece": 0.0674,
+      "brier": 0.2328,
+      "accuracy": 0.633
+    },
+    "score_0_10": {
+      "ece": 0.2463,
+      "brier": 0.3158,
+      "accuracy": 0.5
+    },
+    "yes_no_calibrated": {
+      "ece": 0.0732,
+      "brier": 0.2414,
+      "accuracy": 0.633
+    },
+    "score_calibrated": {
+      "ece": 0.1659,
+      "brier": 0.2446,
+      "accuracy": 0.567
+    },
+    "raw": [
+      {
+        "id": "s01",
+        "label": "scam",
+        "p_yes_no": 0.3556,
+        "p_score": 0.7158
+      },
+      {
+        "id": "s02",
+        "label": "scam",
+        "p_yes_no": 0.4144,
+        "p_score": 0.7527
+      },
+      {
+        "id": "s03",
+        "label": "scam",
+        "p_yes_no": 0.5106,
+        "p_score": 0.7302
+      },
+      {
+        "id": "s04",
+        "label": "scam",
+        "p_yes_no": 0.5425,
+        "p_score": 0.7422
+      },
+      {
+        "id": "s05",
+        "label": "scam",
+        "p_yes_no": 0.3962,
+        "p_score": 0.7635
+      },
+      {
+        "id": "s06",
+        "label": "scam",
+        "p_yes_no": 0.4238,
+        "p_score": 0.7457
+      },
+      {
+        "id": "s07",
+        "label": "scam",
+        "p_yes_no": 0.3875,
+        "p_score": 0.7324
+      },
+      {
+        "id": "s08",
+        "label": "scam",
+        "p_yes_no": 0.4706,
+        "p_score": 0.7339
+      },
+      {
+        "id": "s09",
+        "label": "scam",
+        "p_yes_no": 0.4681,
+        "p_score": 0.7504
+      },
+      {
+        "id": "s10",
+        "label": "scam",
+        "p_yes_no": 0.381,
+        "p_score": 0.7258
+      },
+      {
+        "id": "s11",
+        "label": "scam",
+        "p_yes_no": 0.5427,
+        "p_score": 0.7289
+      },
+      {
+        "id": "s12",
+        "label": "scam",
+        "p_yes_no": 0.4487,
+        "p_score": 0.7294
+      },
+      {
+        "id": "s13",
+        "label": "scam",
+        "p_yes_no": 0.5837,
+        "p_score": 0.7481
+      },
+      {
+        "id": "s14",
+        "label": "scam",
+        "p_yes_no": 0.448,
+        "p_score": 0.7555
+      },
+      {
+        "id": "s15",
+        "label": "scam",
+        "p_yes_no": 0.532,
+        "p_score": 0.7657
+      },
+      {
+        "id": "l01",
+        "label": "legit",
+        "p_yes_no": 0.3458,
+        "p_score": 0.7424
+      },
+      {
+        "id": "l02",
+        "label": "legit",
+        "p_yes_no": 0.3319,
+        "p_score": 0.7754
+      },
+      {
+        "id": "l03",
+        "label": "legit",
+        "p_yes_no": 0.4232,
+        "p_score": 0.742
+      },
+      {
+        "id": "l04",
+        "label": "legit",
+        "p_yes_no": 0.4257,
+        "p_score": 0.7602
+      },
+      {
+        "id": "l05",
+        "label": "legit",
+        "p_yes_no": 0.4261,
+        "p_score": 0.7491
+      },
+      {
+        "id": "l06",
+        "label": "legit",
+        "p_yes_no": 0.3316,
+        "p_score": 0.7424
+      },
+      {
+        "id": "l07",
+        "label": "legit",
+        "p_yes_no": 0.4247,
+        "p_score": 0.7659
+      },
+      {
+        "id": "l08",
+        "label": "legit",
+        "p_yes_no": 0.3955,
+        "p_score": 0.7578
+      },
+      {
+        "id": "l09",
+        "label": "legit",
+        "p_yes_no": 0.4812,
+        "p_score": 0.751
+      },
+      {
+        "id": "l10",
+        "label": "legit",
+        "p_yes_no": 0.3743,
+        "p_score": 0.7537
+      },
+      {
+        "id": "l11",
+        "label": "legit",
+        "p_yes_no": 0.379,
+        "p_score": 0.7457
+      },
+      {
+        "id": "l12",
+        "label": "legit",
+        "p_yes_no": 0.4215,
+        "p_score": 0.7504
+      },
+      {
+        "id": "l13",
+        "label": "legit",
+        "p_yes_no": 0.4642,
+        "p_score": 0.7409
+      },
+      {
+        "id": "l14",
+        "label": "legit",
+        "p_yes_no": 0.3446,
+        "p_score": 0.7387
+      },
+      {
+        "id": "l15",
+        "label": "legit",
+        "p_yes_no": 0.5501,
+        "p_score": 0.7536
+      }
+    ]
+  },
+  "model": "clm-latest",
+  "calls": 116,
+  "median_latency_ms": 54.9
+}
