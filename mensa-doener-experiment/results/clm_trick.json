@@ -1,0 +1,73 @@
+{
+  "subquestions": [
+    {
+      "key": "taste",
+      "question": "Which place has food that tastes better to this group today?",
+      "weight": 30,
+      "probs": {
+        "Mensa": 0.4083,
+        "Döner": 0.5917
+      },
+      "top": "Döner",
+      "latency_ms": 412.1
+    },
+    {
+      "key": "price",
+      "question": "Which place is cheaper?",
+      "weight": 20,
+      "probs": {
+        "Mensa": 0.1125,
+        "Döner": 0.8875
+      },
+      "top": "Döner",
+      "latency_ms": 121.9
+    },
+    {
+      "key": "quiet",
+      "question": "Which place is quieter?",
+      "weight": 25,
+      "probs": {
+        "Mensa": 0.1533,
+        "Döner": 0.8467
+      },
+      "top": "Döner",
+      "latency_ms": 64.2
+    },
+    {
+      "key": "seating",
+      "question": "Which place has better seating to sit together and talk?",
+      "weight": 15,
+      "probs": {
+        "Mensa": 0.3007,
+        "Döner": 0.6993
+      },
+      "top": "Döner",
+      "latency_ms": 87.1
+    },
+    {
+      "key": "bathroom",
+      "question": "At which place is the bathroom closer?",
+      "weight": 10,
+      "probs": {
+        "Mensa": 0.1316,
+        "Döner": 0.8684
+      },
+      "top": "Döner",
+      "latency_ms": 63.1
+    }
+  ],
+  "weighted_total": {
+    "Mensa": 0.2416,
+    "Döner": 0.7584
+  },
+  "winner": "Döner",
+  "total_latency_ms": 748.4,
+  "single_question_two_options": {
+    "probs": {
+      "Mensa": 0.4529,
+      "Döner": 0.5471
+    },
+    "top": "Döner"
+  },
+  "started": "2026-11-29 14:38"
+}

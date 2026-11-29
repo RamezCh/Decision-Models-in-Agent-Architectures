@@ -1,0 +1,158 @@
+{
+  "price_variants": [
+    {
+      "variant": "1 baseline",
+      "question": "Which place is cheaper?",
+      "probs": {
+        "Mensa": 0.1125,
+        "Döner": 0.8875
+      },
+      "top": "Döner",
+      "expected": "Mensa",
+      "correct": false
+    },
+    {
+      "variant": "2 costs less",
+      "question": "At which place does a meal cost less money?",
+      "probs": {
+        "Mensa": 0.3609,
+        "Döner": 0.6391
+      },
+      "top": "Döner",
+      "expected": "Mensa",
+      "correct": false
+    },
+    {
+      "variant": "3 lower price in euros",
+      "question": "Which option has the lower price in euros?",
+      "probs": {
+        "Mensa": 0.2823,
+        "Döner": 0.7177
+      },
+      "top": "Döner",
+      "expected": "Mensa",
+      "correct": false
+    },
+    {
+      "variant": "4 reversed: more expensive",
+      "question": "Which place is more expensive?",
+      "probs": {
+        "Mensa": 0.2433,
+        "Döner": 0.7567
+      },
+      "top": "Döner",
+      "expected": "Döner",
+      "correct": true
+    },
+    {
+      "variant": "5 price-only options",
+      "question": "Which place is cheaper?",
+      "probs": {
+        "Mensa": 0.002,
+        "Döner": 0.998
+      },
+      "top": "Döner",
+      "expected": "Mensa",
+      "correct": false
+    },
+    {
+      "variant": "6 price-only, no story",
+      "question": "Which place is cheaper?",
+      "probs": {
+        "Mensa": 0.9458,
+        "Döner": 0.0542
+      },
+      "top": "Mensa",
+      "expected": "Mensa",
+      "correct": true
+    },
+    {
+      "variant": "7 prices in the question",
+      "question": "The Mensa costs €3.50 and the Döner shop costs €7.00. Which is cheaper?",
+      "probs": {
+        "Mensa": 0.5505,
+        "Döner": 0.4495
+      },
+      "top": "Mensa",
+      "expected": "Mensa",
+      "correct": true
+    },
+    {
+      "variant": "8 budget framing",
+      "question": "The group wants to spend as little money as possible. Where should they go?",
+      "probs": {
+        "Mensa": 0.3999,
+        "Döner": 0.6001
+      },
+      "top": "Döner",
+      "expected": "Mensa",
+      "correct": false
+    },
+    {
+      "variant": "9 yes/no: Mensa cheaper",
+      "question": "The Mensa is cheaper than the Döner shop.",
+      "p_yes": 0.1606,
+      "expected": "yes",
+      "correct": false
+    },
+    {
+      "variant": "10 yes/no: Döner cheaper",
+      "question": "The Döner shop is cheaper than the Mensa.",
+      "p_yes": 0.1359,
+      "expected": "no",
+      "correct": true
+    }
+  ],
+  "focused_trick": [
+    {
+      "key": "taste",
+      "weight": 30,
+      "probs": {
+        "Mensa": 0.0408,
+        "Döner": 0.9592
+      },
+      "top": "Döner"
+    },
+    {
+      "key": "price",
+      "weight": 20,
+      "probs": {
+        "Mensa": 0.002,
+        "Döner": 0.998
+      },
+      "top": "Döner"
+    },
+    {
+      "key": "quiet",
+      "weight": 25,
+      "probs": {
+        "Mensa": 0.0066,
+        "Döner": 0.9934
+      },
+      "top": "Döner"
+    },
+    {
+      "key": "seating",
+      "weight": 15,
+      "probs": {
+        "Mensa": 0.0042,
+        "Döner": 0.9958
+      },
+      "top": "Döner"
+    },
+    {
+      "key": "bathroom",
+      "weight": 10,
+      "probs": {
+        "Mensa": 0.1258,
+        "Döner": 0.8742
+      },
+      "top": "Döner"
+    }
+  ],
+  "focused_total": {
+    "Mensa": 0.0275,
+    "Döner": 0.9725
+  },
+  "started": "2026-11-29 14:48"
+}

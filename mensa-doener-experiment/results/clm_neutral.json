@@ -1,0 +1,75 @@
+{
+  "subquestions": [
+    {
+      "key": "want",
+      "question": "Which place do the friends want to eat at today?",
+      "weight": 30,
+      "probs": {
+        "Mensa": 0.0002,
+        "Döner": 0.9998
+      },
+      "top": "Döner",
+      "expected": "Döner",
+      "correct": true,
+      "latency_ms": 446.8
+    },
+    {
+      "key": "price",
+      "question": "Which place is cheaper?",
+      "weight": 20,
+      "probs": {
+        "Mensa": 0.9051,
+        "Döner": 0.0949
+      },
+      "top": "Mensa",
+      "expected": "Mensa",
+      "correct": true,
+      "latency_ms": 106.1
+    },
+    {
+      "key": "quiet",
+      "question": "Which place is quieter?",
+      "weight": 25,
+      "probs": {
+        "Mensa": 0.0461,
+        "Döner": 0.9539
+      },
+      "top": "Döner",
+      "expected": "Döner",
+      "correct": true,
+      "latency_ms": 86.7
+    },
+    {
+      "key": "seating",
+      "question": "Which place has better seating to sit together and talk?",
+      "weight": 15,
+      "probs": {
+        "Mensa": 0.0592,
+        "Döner": 0.9408
+      },
+      "top": "Döner",
+      "expected": "Döner",
+      "correct": true,
+      "latency_ms": 84.5
+    },
+    {
+      "key": "bathroom",
+      "question": "At which place is the bathroom closer?",
+      "weight": 10,
+      "probs": {
+        "Mensa": 0.9948,
+        "Döner": 0.0052
+      },
+      "top": "Mensa",
+      "expected": "Döner",
+      "correct": false,
+      "latency_ms": 109.4
+    }
+  ],
+  "weighted_total": {
+    "Mensa": 0.301,
+    "Döner": 0.699
+  },
+  "total_latency_ms": 833.6,
+  "started": "2026-11-29 18:16"
+}

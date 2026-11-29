@@ -1,0 +1,96 @@
+{
+  "variants": [
+    {
+      "variant": "1 baseline (run 8)",
+      "question": "At which place is the bathroom closer?",
+      "probs": {
+        "Mensa": 0.9948,
+        "Döner": 0.0052
+      },
+      "top": "Mensa",
+      "expected": "Döner",
+      "correct": false
+    },
+    {
+      "variant": "2 own bathroom",
+      "question": "Which place has its own bathroom right next to the tables?",
+      "probs": {
+        "Mensa": 0.0,
+        "Döner": 1.0
+      },
+      "top": "Döner",
+      "expected": "Döner",
+      "correct": true
+    },
+    {
+      "variant": "3 same room",
+      "question": "At which place is the bathroom in the same room as the tables?",
+      "probs": {
+        "Mensa": 0.0,
+        "Döner": 1.0
+      },
+      "top": "Döner",
+      "expected": "Döner",
+      "correct": true
+    },
+    {
+      "variant": "4 reversed: walk further",
+      "question": "At which place do you have to walk further to reach the bathroom?",
+      "probs": {
+        "Mensa": 0.1092,
+        "Döner": 0.8908
+      },
+      "top": "Döner",
+      "expected": "Mensa",
+      "correct": false
+    },
+    {
+      "variant": "5 distance in the options",
+      "question": "At which place is the bathroom closer?",
+      "probs": {
+        "Mensa": 0.8875,
+        "Döner": 0.1125
+      },
+      "top": "Mensa",
+      "expected": "Döner",
+      "correct": false
+    },
+    {
+      "variant": "6 convenience",
+      "question": "Which place is more convenient if someone needs the bathroom?",
+      "probs": {
+        "Mensa": 0.0001,
+        "Döner": 0.9999
+      },
+      "top": "Döner",
+      "expected": "Döner",
+      "correct": true
+    },
+    {
+      "variant": "7 fewer steps",
+      "question": "Where does it take fewer steps to get to the bathroom?",
+      "probs": {
+        "Mensa": 0.9175,
+        "Döner": 0.0825
+      },
+      "top": "Mensa",
+      "expected": "Döner",
+      "correct": false
+    },
+    {
+      "variant": "8 yes/no: Döner closer",
+      "question": "At the Döner shop the bathroom is closer than at the Mensa.",
+      "p_yes": 0.8231,
+      "expected": "yes",
+      "correct": true
+    },
+    {
+      "variant": "9 yes/no: Mensa closer",
+      "question": "At the Mensa the bathroom is closer than at the Döner shop.",
+      "p_yes": 0.2062,
+      "expected": "no",
+      "correct": true
+    }
+  ],
+  "started": "2026-11-29 19:25"
+}
